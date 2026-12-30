@@ -2,16 +2,18 @@
 
 An interactive way to practice choosing the right marketing calculation and using the result to make a business decision. The entire studio runs offline in a single HTML file.
 
-**11 lessons · 44 visual scenes · 34 practice questions · 2 interactive cases**
+**11** lessons · **44** visual scenes · **34** practice questions · **2** interactive cases
 
-## Would you run the discount?
+---
 
-A café sells 20 bundles a day at $10 each. Each bundle costs $4 to make. The owner wants to cut the price to $8 to bring in more customers.
+## ☕ Would you run the discount?
 
-**How many bundles would the café need to sell to earn the same daily profit?**
+> A café sells 20 bundles a day at $10 each. Each bundle costs $4 to make. The owner wants to cut the price to $8 to bring in more customers.
+>
+> **How many bundles would the café need to sell to earn the same daily profit?**
 
 <details>
-<summary>Work through the decision</summary>
+<summary><strong>Work through the decision</strong></summary>
 
 Assume the café has room to serve more customers and its fixed costs stay the same.
 
@@ -20,7 +22,7 @@ Assume the café has room to serve more customers and its fixed costs stay the s
 | Price per bundle | $10 | $8 |
 | Variable cost per bundle | $4 | $4 |
 | Contribution per bundle | $6 | $4 |
-| Bundles needed for $120 in total contribution | 20 | 30 |
+| Bundles needed for $120 in total contribution | **20** | **30** |
 
 The customer saves $2. The café gives up a third of its contribution on every bundle, including the ones it would have sold at full price.
 
@@ -36,7 +38,7 @@ A formula sheet could tell someone how to calculate contribution. The café owne
 
 After discussing the idea with my marketing professor, I built Marketing Math Studio as a companion to BA500 Marketing. I wanted an instructor to be able to open a single example during class and a student to be able to take the same file home, change the numbers and practice at their own pace.
 
-## How it works
+## 🧭 How it works
 
 Each lesson takes one concept through three stages.
 
@@ -48,36 +50,36 @@ The **formula guide** starts with business questions and helps students choose a
 
 ## Two stories that bring the concepts together
 
-### Morrow Café · From counter to shelf
+### ☕ Morrow Café · From counter to shelf
 
 Maya wants to take her favorite café experience home. As Morrow’s marketing manager, you decide how to launch a coffee tin, evaluate a discount and weigh a grocery store offer. A $20 shelf price looks familiar, but how much of it reaches Morrow? What happens if existing customers switch to the new channel?
 
-### Stride Studio · From first click to lasting habit
+### 👟 Stride Studio · From first click to lasting habit
 
 Leo signs up for a fitness trial and decides whether the service fits his routine. As Stride’s growth lead, you follow the cost of acquiring a paying member, the time it takes to earn that money back and the value of improving retention. Can a campaign create value over a year and still miss a five-month payback deadline?
 
 Across both stories, students choose a method and complete **19 calculations**. Each story ends with a recommendation and a fresh scenario students can discuss before revealing the reasoning.
 
-## What students can practice
+## 📊 What students can practice
 
 | Business question | Concepts |
 | --- | --- |
-| What do we earn on each sale? | Contribution, fixed and variable costs, operating profit, margin and markup |
-| How much do we need to sell? | Break-even volume, target profit and pricing changes |
-| Is this growth worthwhile? | Incremental campaign profit, distribution margins and cannibalization |
-| Where do we lose customers? | Funnel conversion, retention and churn |
-| How much can we spend to acquire a customer? | Acquisition cost, lifetime value, discounting, value-to-cost ratios and payback |
-| How much of the market do we serve? | Market definition and unit share |
+| **What do we earn on each sale?** | Contribution, fixed and variable costs, operating profit, margin and markup |
+| **How much do we need to sell?** | Break-even volume, target profit and pricing changes |
+| **Is this growth worthwhile?** | Incremental campaign profit, distribution margins and cannibalization |
+| **Where do we lose customers?** | Funnel conversion, retention and churn |
+| **How much can we spend to acquire a customer?** | Acquisition cost, lifetime value, discounting, value-to-cost ratios and payback |
+| **How much of the market do we serve?** | Market definition and unit share |
 
-## Getting started
+## ⬇️ Getting started
 
-1. Download the HTML file from this repository. If GitHub displays the source, use **Download raw file**.
+1. Download the [HTML file](Marketing-Math-Studio.html) from this repository. If GitHub displays the source, use **Download raw file**.
 2. Open the downloaded file in a modern browser with JavaScript enabled.
 3. Start with **Every sale has a job**, or go straight to **Story cases** to practice choosing the calculation yourself.
 
 For a classroom demonstration, switch to **Classroom view** and open the pricing experiment. Ask students to predict the required volume before changing the price. After the result appears, ask what evidence would convince them to approve the discount.
 
-## How it’s built
+## 🛠️ How it’s built
 
 The file contains HTML, CSS, vanilla JavaScript and inline SVG. It needs no installation, build step, account or server. Keeping everything in one file makes it easy to distribute through a course platform and open without an internet connection.
 
